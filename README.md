@@ -1,16 +1,18 @@
-# React + Vite
+# Leetcode extension app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Purpos of this Extension
 
-Currently, two official plugins are available:
+- Lost track, it will Keep track of your streaks.
+- Fail to remember it will Reminder to do the question at the start, mid and end of the day.
+- Aims lack of motivation with Encouraging qoutes and points.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# Take a step towards healthy habit.
 
-## React Compiler
+1. Git fork this repo.(you can develop on top of this repository)
+2. Git clone, the forked repo into your local.
+3. Run command `npm install`
+4. Run `npm run build`.
+5. Now you will see a `dist` folder into your directory.
+6. Go you `chrome://extensions/` there you will see option Load Unpacked on top left click on it and then select the `dist` folder.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### This code is under development, feel free to contribute.
