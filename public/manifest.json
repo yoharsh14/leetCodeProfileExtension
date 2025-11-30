@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "react-bgC-extension",
+  "version": "1.0.0",
+  "description": "change colour of the background",
+  "permissions": ["scripting", "active tab"],
+  "host_permissions": ["<all_urls>"],
+
+  "action": {
+    "default_popup": "index.html"
+  },
+  "icons": {
+    "16": "vite.svg"
+  }
+}
